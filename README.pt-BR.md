@@ -40,31 +40,22 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 Você precisa de três coisas, todas do Habblaud:
 
 1. **Windows 10 ou 11.** Não instala mais nada; usa o PowerShell que já vem no Windows.
-2. **Habblaud com o mod do Claude Code** (é o mod que registra o seu uso do Claude). Na pasta do Habblaud: `npm run mod:install`. Testado com o Habblaud 0.11.0.
+2. **Habblaud com o mod do Claude Code** (é o mod que registra o seu uso do Claude). Na pasta do Habblaud: `npm run mod:install`. Testado com o Habblaud 0.11.0 e com o fork (1.0.7).
 3. **Para Codex e Gemini:** o servidor do Habblaud rodando. Se estiver desligado, o notch tenta ligá-lo. Sem ele você continua vendo o Claude.
 
 Teste rápido: se o escritório do Habblaud já mostra o seu uso, o notch também vai mostrar.
 
-### Ainda não tem o Habblaud? Instale primeiro (5 minutos)
+### Ainda não tem o Habblaud? Instale primeiro (3 minutos)
 
-O [Habblaud](https://github.com/marmottajr/habblaud) é criado por marmottajr (MIT). Use [este fork](https://github.com/carlosferreirareis/habblaud) para tudo combinar com o notch; o guia completo está no README do original. O caminho curto, no Windows, sem Docker:
-
-1. Instale o **[Claude Code](https://code.claude.com)** (versão 2.1.287 ou mais nova), o **[Node.js](https://nodejs.org) 22.12 ou mais novo** e o **[Git](https://git-scm.com/download/win)**.
-2. No PowerShell, na pasta `Tools` do seu usuário (é onde o notch procura por padrão):
+Use o [fork do Habblaud](https://github.com/carlosferreirareis/habblaud) (baseado no [marmottajr/habblaud](https://github.com/marmottajr/habblaud), MIT). Ele acrescenta Gemini / Antigravity, para o notch mostrar os três, e instala no Windows com uma linha. Você precisa de [Git](https://git-scm.com/download/win), [Node.js](https://nodejs.org) 22.12+ e [Claude Code](https://code.claude.com); o instalador avisa o que faltar. No PowerShell:
 
 ```powershell
-mkdir $env:USERPROFILE\Tools -Force; cd $env:USERPROFILE\Tools
-git clone https://github.com/carlosferreirareis/habblaud.git
-cd habblaud
-npm install
-npm run mod:install
-npm run build
-npm start
+irm https://raw.githubusercontent.com/carlosferreirareis/habblaud/main/install-windows.ps1 | iex
 ```
 
-3. Abra **http://localhost:4747** para ver o Habblaud funcionando, abra o Claude Code em qualquer projeto e **depois** instale o notch (comando lá em cima).
+Ele coloca o Habblaud em `%USERPROFILE%\Tools\habblaud` (onde o notch procura por padrão), instala o mod do Claude Code e liga o Habblaud com o Windows. Abra **http://localhost:4747** para ver, use o Claude Code uma vez e então instale o notch (comando lá em cima). Prefere o Habblaud original? Funciona também, mas sem o Gemini.
 
-Se instalou o Habblaud em outra pasta, defina `HABBLAUD_DIR` (veja *Configurações*). O Habblaud suporta Windows 10/11 oficialmente (o README dele lista). O notch foi feito e testado com o Habblaud 0.11.0; versões mais novas do Habblaud ainda não foram testadas.
+O notch foi feito com o Habblaud 0.11.0; a 1.0.7 do fork devolve os mesmos campos de uso (conferido com os dados do Gemini).
 
 ## Como usar
 
