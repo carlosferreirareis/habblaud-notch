@@ -54,7 +54,7 @@ function Bloco($n, $titulo) {
   <Grid Width="$($script:BarW)" Height="6" Margin="0,4,0,3" HorizontalAlignment="Left">
     <Border CornerRadius="3" Background="#33FFFFFF"/><Border x:Name="b$n" CornerRadius="3" HorizontalAlignment="Left" Width="0"/>
   </Grid>
-  <TextBlock x:Name="t$n" Foreground="#C9D1D9" FontSize="11"/>
+  <TextBlock x:Name="t$n" Foreground="#C9D1D9" FontSize="11" TextWrapping="Wrap" Width="$($script:BarW)" HorizontalAlignment="Left"/>
 </StackPanel>
 "@
 }
@@ -96,4 +96,5 @@ function AtualizaCartao($c, $e, $agoraMs, $online) {
   elseif (-not $e.Five -and -not $e.Week) { $nota = 'Sem leitura recente. Aparece quando uma sessão de ' + $e.Nome + ' rodar.' }
   elseif ($e.Stale -and $e.Fetched) { $nota = 'Desatualizado há ' + [Math]::Floor(($agoraMs - [double]$e.Fetched) / 60000) + ' min.' }
   $c.FindName('nota').Text = $nota
+  $c.FindName('nota').Visibility = if ($nota) { 'Visible' } else { 'Collapsed' }   # sem nota, sem espaco sobrando
 }
