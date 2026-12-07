@@ -47,14 +47,14 @@ Teste rápido: se o escritório do Habblaud já mostra o seu uso, o notch també
 
 ### Ainda não tem o Habblaud? Instale primeiro (5 minutos)
 
-O [Habblaud](https://github.com/marmottajr/habblaud) é um projeto de outra pessoa (MIT); o guia completo está no README dele. O caminho curto, no Windows, sem Docker:
+O [Habblaud](https://github.com/marmottajr/habblaud) é criado por marmottajr (MIT). Use [este fork](https://github.com/carlosferreirareis/habblaud) para tudo combinar com o notch; o guia completo está no README do original. O caminho curto, no Windows, sem Docker:
 
 1. Instale o **[Claude Code](https://code.claude.com)** (versão 2.1.287 ou mais nova), o **[Node.js](https://nodejs.org) 22.12 ou mais novo** e o **[Git](https://git-scm.com/download/win)**.
 2. No PowerShell, na pasta `Tools` do seu usuário (é onde o notch procura por padrão):
 
 ```powershell
 mkdir $env:USERPROFILE\Tools -Force; cd $env:USERPROFILE\Tools
-git clone https://github.com/marmottajr/habblaud.git
+git clone https://github.com/carlosferreirareis/habblaud.git
 cd habblaud
 npm install
 npm run mod:install
