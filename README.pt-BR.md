@@ -64,7 +64,7 @@ npm start
 
 3. Abra **http://localhost:4747** para ver o Habblaud funcionando, abra o Claude Code em qualquer projeto e **depois** instale o notch (comando lá em cima).
 
-Se instalou o Habblaud em outra pasta, defina `HABBLAUD_DIR` (veja *Configurações*). O Habblaud avisa que testou em macOS e Linux; no Windows, rodar com Node (como acima) funciona, mas não é o caminho que ele documenta.
+Se instalou o Habblaud em outra pasta, defina `HABBLAUD_DIR` (veja *Configurações*). O Habblaud suporta Windows 10/11 oficialmente (o README dele lista). O notch foi feito e testado com o Habblaud 0.11.0; versões mais novas do Habblaud ainda não foram testadas.
 
 ## Como usar
 
