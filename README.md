@@ -45,6 +45,27 @@ You need three things, all about Habblaud:
 
 Quick check: if Habblaud's office already shows your usage, the notch will too.
 
+### Don't have Habblaud yet? Install it first (5 minutes)
+
+[Habblaud](https://github.com/marmottajr/habblaud) is someone else's project (MIT); its README has the full guide. The short path on Windows, without Docker:
+
+1. Install **[Claude Code](https://code.claude.com)** (version 2.1.287 or newer), **[Node.js](https://nodejs.org) 22.12 or newer** and **[Git](https://git-scm.com/download/win)**.
+2. In PowerShell, in the `Tools` folder of your user (where the notch looks by default):
+
+```powershell
+mkdir $env:USERPROFILE\Tools -Force; cd $env:USERPROFILE\Tools
+git clone https://github.com/marmottajr/habblaud.git
+cd habblaud
+npm install
+npm run mod:install
+npm run build
+npm start
+```
+
+3. Open **http://localhost:4747** to see Habblaud running, use Claude Code in any project, and **then** install the notch (command above).
+
+If you installed Habblaud somewhere else, set `HABBLAUD_DIR` (see *Settings*). Habblaud says it was tested on macOS and Linux; running it with Node on Windows (as above) works, but it is not the path it documents.
+
 ## Using it
 
 | You want to… | Do this |
