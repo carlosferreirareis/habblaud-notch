@@ -25,7 +25,7 @@ It reads **no credentials** and makes **no internet requests**. The only network
 ## Install
 
 ```powershell
-git clone https://github.com/<you>/habblaud-notch.git
+git clone https://github.com/carlosferreirareis/habblaud-notch.git
 cd habblaud-notch
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```

@@ -25,7 +25,7 @@ Ele **não lê credenciais** e **não acessa a internet**. O único tráfego de 
 ## Instalação
 
 ```powershell
-git clone https://github.com/<voce>/habblaud-notch.git
+git clone https://github.com/carlosferreirareis/habblaud-notch.git
 cd habblaud-notch
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
